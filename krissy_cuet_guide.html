@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>for krissy 🌸 cuet june 6</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --bg:        #1a1520;
+  --bg2:       #201a2a;
+  --card:      #261f32;
+  --card2:     #2e2540;
+  --border:    #3d3050;
+  --border2:   #4a3d60;
+  --text:      #e8dff0;
+  --mid:       #b8a8cc;
+  --soft:      #7a6e8a;
+  --rose:      #c98b8b;
+  --rose-dim:  #7a4e52;
+  --mauve:     #a07890;
+  --blush:     #8a5e6a;
+  --gold:      #c4a060;
+  --gold-dim:  #7a6030;
+  --bio:       #6aaa88;
+  --bio-dim:   #2a4a38;
+  --bio-glow:  rgba(106,170,136,0.15);
+  --chem:      #7a9acc;
+  --chem-dim:  #243050;
+  --chem-glow: rgba(122,154,204,0.15);
+  --gat:       #c4906a;
+  --gat-dim:   #4a3020;
+  --gat-glow:  rgba(196,144,106,0.15);
+  --time:      #c98b8b;
+  --time-dim:  #4a2a30;
+  --radius:    16px;
+  --shadow:    0 4px 28px rgba(0,0,0,0.4);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Lora', Georgia, serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 60% 50% at 15% 20%, rgba(160,120,144,0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 85% 80%, rgba(106,170,136,0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 50% 50%, rgba(122,154,204,0.04) 0%, transparent 70%);
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+/* ── HERO ── */
+.hero {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 56px 24px 40px;
+  text-align: center;
+}
+.kicker {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: var(--soft);
+  margin-bottom: 16px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.4rem, 7vw, 4rem);
+  color: var(--text);
+  line-height: 1.1;
+  margin-bottom: 14px;
+}
+.hero h1 em { color: var(--rose); font-style: italic; }
+.hero-note {
+  font-style: italic;
+  color: var(--mid);
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 24px;
+  padding: 0 8px;
+}
+.hero-note strong { font-style: normal; color: var(--rose); }
+.date-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, var(--blush), #5a3a50);
+  color: var(--text);
+  padding: 10px 24px;
+  border-radius: 40px;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.72rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+.sprinkle { font-size: 1rem; margin-top: 20px; letter-spacing: 7px; opacity: 0.5; }
+
+/* ── WRAP & TABS ── */
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 18px 80px; }
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+.tab {
+  padding: 9px 22px;
+  border: 1.5px solid var(--border);
+  border-radius: 40px;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: var(--card);
+  color: var(--soft);
+  transition: all 0.22s;
+}
+.tab:hover { border-color: var(--border2); color: var(--mid); transform: translateY(-2px); }
+.tab[data-t="bio"].on  { background: var(--bio-dim);  border-color: var(--bio);  color: var(--bio);  box-shadow: 0 0 16px var(--bio-glow); }
+.tab[data-t="chem"].on { background: var(--chem-dim); border-color: var(--chem); color: var(--chem); box-shadow: 0 0 16px var(--chem-glow); }
+.tab[data-t="gat"].on  { background: var(--gat-dim);  border-color: var(--gat);  color: var(--gat);  box-shadow: 0 0 16px var(--gat-glow); }
+.tab[data-t="time"].on { background: var(--time-dim); border-color: var(--time); color: var(--time); }
+
+.pane { display: none; animation: rise 0.3s ease; }
+.pane.on { display: block; }
+@keyframes rise { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+
+/* ── PANE HEADER ── */
+.ph {
+  display: flex; align-items: flex-start; gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+.ph-icon { font-size: 2rem; line-height: 1; }
+.ph-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--text);
+  margin-bottom: 3px;
+}
+.ph-text .sub { font-style: italic; color: var(--soft); font-size: 0.88rem; }
+
+/* ── SOFT NOTE ── */
+.soft-note {
+  border-radius: var(--radius);
+  padding: 18px 22px;
+  margin-bottom: 26px;
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--mid);
+  border-left: 3px solid;
+  background: var(--card);
+}
+.soft-note.bio-n  { border-color: var(--bio);  background: rgba(106,170,136,0.07); }
+.soft-note.chem-n { border-color: var(--chem); background: rgba(122,154,204,0.07); }
+.soft-note.gat-n  { border-color: var(--gat);  background: rgba(196,144,106,0.07); }
+.soft-note strong { font-style: normal; color: var(--rose); }
+
+/* ── TIER LABELS ── */
+.tier-label {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin: 28px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.tier-label::after { content:''; flex:1; height:1px; background: var(--border); }
+.tier-label.t1 { color: var(--rose); }
+.tier-label.t2 { color: var(--gold); }
+.tier-label.t3 { color: var(--bio); }
+
+/* ── TOPIC ROWS ── */
+.topic-row {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border: 1px solid var(--border);
+  transition: border-color 0.2s;
+}
+.topic-row:hover { border-color: var(--border2); }
+.topic-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+.topic-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--text);
+  flex: 1;
+  min-width: 180px;
+}
+.q-tag {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+.q-bio  { background: var(--bio-dim);  color: var(--bio);  border: 1px solid rgba(106,170,136,0.3); }
+.q-chem { background: var(--chem-dim); color: var(--chem); border: 1px solid rgba(122,154,204,0.3); }
+.q-gat  { background: var(--gat-dim);  color: var(--gat);  border: 1px solid rgba(196,144,106,0.3); }
+
+.topic-points {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  margin-bottom: 12px;
+}
+.topic-points li {
+  font-size: 0.85rem;
+  color: var(--mid);
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  line-height: 1.5;
+}
+.topic-points li::before { content: '·'; color: var(--blush); font-size: 1.1rem; line-height: 1.1; }
+
+/* ── VIDEO LINKS ── */
+.vlink {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 4px 0 0;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.65rem;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  border: 1px solid;
+  transition: all 0.2s;
+}
+.vlink:hover { transform: translateY(-2px); }
+.vlink.bio-v  { background: var(--bio-dim);  border-color: var(--bio);  color: var(--bio); }
+.vlink.chem-v { background: var(--chem-dim); border-color: var(--chem); color: var(--chem); }
+.vlink.gat-v  { background: var(--gat-dim);  border-color: var(--gat);  color: var(--gat); }
+
+/* ── PRACTICE BOX ── */
+.prac-box {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-top: 28px;
+  border: 1px solid var(--border);
+}
+.prac-box h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.05rem;
+  color: var(--text);
+  margin-bottom: 14px;
+}
+.prac-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.prac-list li {
+  font-size: 0.88rem;
+  color: var(--mid);
+  padding: 9px 13px;
+  background: var(--card2);
+  border-radius: 10px;
+  border-left: 2px solid var(--blush);
+  line-height: 1.55;
+}
+.prac-list a { color: var(--rose); text-decoration: none; }
+.prac-list a:hover { text-decoration: underline; }
+
+/* ── HURDLE BOXES ── */
+.hurdle-box {
+  border-radius: var(--radius);
+  padding: 22px 22px 20px;
+  margin-top: 16px;
+  background: var(--bg2);
+  border: 1px solid var(--gold-dim);
+  box-shadow: 0 0 30px rgba(196,160,96,0.06);
+}
+.hurdle-hd {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+.hurdle-intro {
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--mid);
+  line-height: 1.75;
+  margin-bottom: 14px;
+}
+
+/* ── DRILL TABLE ── */
+.drill-wrap { overflow-x: auto; border-radius: 10px; border: 1px solid var(--border); }
+.drill-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  min-width: 520px;
+}
+.drill-table thead tr { background: var(--card2); }
+.drill-table th {
+  padding: 10px 14px;
+  text-align: left;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--soft);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+.drill-table td {
+  padding: 9px 14px;
+  border-bottom: 1px solid var(--border);
+  color: var(--mid);
+  line-height: 1.5;
+  vertical-align: top;
+}
+.drill-table td em { font-style: italic; color: var(--rose); }
+.drill-table tr:last-child td { border-bottom: none; }
+.drill-table tr:hover td { background: rgba(255,255,255,0.02); }
+
+/* ── GK GRID ── */
+.gk-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(256px, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+.gk-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+}
+.gk-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.92rem;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+.gk-list { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+.gk-list li {
+  font-size: 0.81rem;
+  color: var(--mid);
+  line-height: 1.45;
+  padding-left: 14px;
+  position: relative;
+}
+.gk-list li::before { content: '✦'; font-size: 0.45rem; position: absolute; left: 0; top: 5px; color: var(--rose); }
+
+/* ── TIMETABLE ── */
+.countdown {
+  text-align: center;
+  padding: 28px 20px;
+  background: linear-gradient(135deg, var(--card2), rgba(90,58,80,0.4));
+  border-radius: var(--radius);
+  margin-bottom: 28px;
+  border: 1px solid var(--border2);
+}
+.countdown h3 { font-family:'Playfair Display',serif; font-size:1.1rem; color:var(--mid); margin-bottom:10px; }
+.cd-num { font-family:'DM Mono',monospace; font-size:4rem; color:var(--rose); line-height:1; }
+.cd-label { font-family:'DM Mono',monospace; font-size:0.65rem; letter-spacing:3px; text-transform:uppercase; color:var(--soft); margin-top:4px; }
+.cd-note { font-style:italic; font-size:0.85rem; color:var(--soft); margin-top:10px; }
+
+.week {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+}
+.week.exam-day { border-color: var(--rose); background: rgba(201,139,139,0.07); }
+.week-hd {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--mauve);
+  margin-bottom: 14px;
+}
+.day {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+  font-size: 0.88rem;
+}
+.day:last-child { border-bottom: none; }
+.dl {
+  font-family: 'DM Mono', monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--soft);
+  line-height: 1.6;
+  padding-top: 2px;
+}
+.dt { color: var(--mid); line-height: 1.6; }
+.tt {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-family: 'DM Mono', monospace;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-right: 5px;
+}
+.t-bio  { background: var(--bio-dim);  color: var(--bio); }
+.t-chem { background: var(--chem-dim); color: var(--chem); }
+.t-gat  { background: var(--gat-dim);  color: var(--gat); }
+.t-rev  { background: rgba(196,160,96,0.15); color: var(--gold); }
+.t-mock { background: rgba(160,120,144,0.2); color: var(--mauve); }
+.t-rest { background: rgba(201,139,139,0.15); color: var(--rose); }
+
+/* ── FINAL QUOTE ── */
+.final {
+  text-align: center;
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  margin-top: 28px;
+  background: linear-gradient(135deg, var(--card2), rgba(90,58,80,0.3));
+  border: 1px solid var(--border2);
+}
+.final .q {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.3rem;
+  color: var(--rose);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.final p { font-size: 0.93rem; color: var(--mid); line-height: 1.8; font-style: italic; }
+.final small { display: block; margin-top: 18px; font-family: 'DM Mono', monospace; font-size: 0.62rem; letter-spacing: 1.5px; color: var(--soft); }
+
+@media(max-width:560px) {
+  .day { grid-template-columns: 1fr; }
+  .topic-top { flex-direction: column; align-items: flex-start; }
+  .gk-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ HERO ═══ -->
+<div class="hero">
+  <div class="kicker">✦ made just for you ✦</div>
+  <h1>you've got this,<br><em>Krissy</em> 🌸</h1>
+  <p class="hero-note">
+    i put this together because i believe in you completely. no physics, no maths — just three subjects that are <strong>genuinely yours</strong> to own. everything is already in you. this is just your map home. 🧭
+  </p>
+  <div class="date-pill">🌸 exam day · june 6th</div>
+  <div class="sprinkle">🌿 🪷 🌙 🪷 🌿</div>
+</div>
+
+<div class="wrap">
+  <div class="tabs">
+    <button class="tab on" data-t="bio">🌿 biology</button>
+    <button class="tab" data-t="chem">🫧 chemistry</button>
+    <button class="tab" data-t="gat">🧠 gat</button>
+    <button class="tab" data-t="time">🗓️ timetable</button>
+  </div>
+
+  <!-- ══════ BIOLOGY ══════ -->
+  <div class="pane on" id="pane-bio">
+    <div class="ph">
+      <div class="ph-icon">🌿</div>
+      <div class="ph-text">
+        <h2>Biology</h2>
+        <span class="sub">50 questions · 60 minutes · all compulsory · +5 correct / –1 wrong</span>
+      </div>
+    </div>
+    <div class="soft-note bio-n">
+      bio is your friendliest subject. it's 90% straight from NCERT class 12 — the same book you've already been through. think of this not as "so much to do" but as <strong>so many marks that are already yours</strong> — you just need to remind yourself of what you already know. 🌱
+    </div>
+
+    <div class="tier-label t1">🌸 tier 1 — your highest scorers, do these first</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🧬 Molecular Basis of Inheritance</span>
+        <span class="q-tag q-bio">~7–8 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>DNA & RNA structure, DNA packaging in nucleosome</li>
+        <li>DNA replication — semi-conservative, enzymes involved</li>
+        <li>Transcription & Translation, Central Dogma</li>
+        <li>Lac operon — inducer, repressor, structural genes</li>
+        <li>Genetic code properties, DNA fingerprinting basics</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=O8PJve-RYn4" target="_blank">▶ Complete Bio One Shot — Nichod (Adda247)</a>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=ozQFrxvB07g" target="_blank">▶ Bio All Important Qs One Shot (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌸 Human Reproduction + Reproductive Health</span>
+        <span class="q-tag q-bio">~6–8 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Male & female reproductive system anatomy</li>
+        <li>Spermatogenesis, oogenesis, menstrual cycle stages</li>
+        <li>Fertilisation → implantation → blastocyst formation</li>
+        <li>IVF, ZIFT, MTP, IUDs, barrier & hormonal contraception</li>
+        <li>STDs, amniocentesis, reproductive health awareness</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=SiYzQkIY43o" target="_blank">▶ Human Reproduction Lecture (Adda247)</a>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=ozQFrxvB07g" target="_blank">▶ Bio Important Qs — Nichod (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🦠 Human Health & Disease</span>
+        <span class="q-tag q-bio">~4–6 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Malaria — Plasmodium lifecycle, Anopheles vector</li>
+        <li>HIV/AIDS — stages, viral replication, how it's tested</li>
+        <li>Immunity — innate vs adaptive, active vs passive, vaccines</li>
+        <li>Antibody structure (4 polypeptide chains — 2 heavy, 2 light)</li>
+        <li>Cancer types, drug & alcohol abuse</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=qlEzYn70Xg0" target="_blank">▶ Health & Disease Chapter MCQs (Adda247)</a>
+    </div>
+
+    <div class="tier-label t2">🍃 tier 2 — steady marks, very doable</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🧪 Biotechnology & Applications</span>
+        <span class="q-tag q-bio">~4–5 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>rDNA technology — restriction enzymes (EcoRI cuts at GAATTC), vectors, PCR</li>
+        <li>Gel electrophoresis, gene cloning, Southern blotting</li>
+        <li>Insulin production (humulin), gene therapy, RNAi</li>
+        <li>Bt toxin (Bt cotton), GM crops, transgenic animals</li>
+        <li>Biopiracy, biosafety issues, cloning basics</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=ZFqrVkxDIyQ" target="_blank">▶ Biotechnology One Shot — Prarambh (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌺 Genetics — Mendel, Disorders, Evolution</span>
+        <span class="q-tag q-bio">~4–5 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Mendelian ratios, codominance, incomplete dominance</li>
+        <li>Sex determination (XX/XY), haemophilia, colour blindness (X-linked)</li>
+        <li>Chromosomal disorders — Down's (trisomy 21), Turner's (45,X), Klinefelter's (47,XXY)</li>
+        <li>Hardy-Weinberg principle, types of natural selection</li>
+        <li>Human evolution milestones — Homo erectus → Homo sapiens</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=6GOxz5YyHaQ" target="_blank">▶ Genetics & Evolution Top 100 Qs (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌾 Microbes in Human Welfare</span>
+        <span class="q-tag q-bio">~3–4 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>STP — primary (settling) → secondary (activated sludge) → BOD reduction</li>
+        <li>Biogas — methanogens, anaerobic digestion, biogas plant setup</li>
+        <li>Fermentation products — curd (Lactobacillus), bread (yeast), alcohol</li>
+        <li>Antibiotics (penicillin from Penicillium), biofertilisers (Rhizobium)</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=O8PJve-RYn4" target="_blank">▶ Covered in Bio One Shot — Nichod (Adda247)</a>
+    </div>
+
+    <div class="tier-label t3">🌙 tier 3 — light touch, still free marks</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌍 Ecology & Environment</span>
+        <span class="q-tag q-bio">~3–4 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Energy flow, food chains, trophic levels, ecological pyramids</li>
+        <li>Decomposition — detritus → fragmentation → leaching → humification</li>
+        <li>Biodiversity — in-situ (national parks) vs ex-situ (seed banks, zoos) conservation</li>
+        <li>Greenhouse effect, ozone depletion, biomagnification (DDT)</li>
+        <li>⚠️ Population interactions & nutrient cycles are reduced in syllabus — don't over-study</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=ozQFrxvB07g" target="_blank">▶ Bio Important Qs One Shot (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌸 Sexual Reproduction in Flowering Plants</span>
+        <span class="q-tag q-bio">~2–3 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Flower structure, male & female gametophytes development</li>
+        <li>Pollination types (self, cross), pollen-pistil interaction, filiform apparatus</li>
+        <li>Double fertilisation, post-fertilisation events (seed, fruit)</li>
+        <li>Apomixis, parthenocarpy, polyembryony definitions</li>
+      </ul>
+      <a class="vlink bio-v" href="https://www.youtube.com/watch?v=KBFov2IKx3A" target="_blank">▶ Reproduction in Organisms — CUET (Adda247)</a>
+    </div>
+
+    <div class="prac-box">
+      <h3>🌿 how to practise biology</h3>
+      <ul class="prac-list">
+        <li>🌸 <a href="https://www.adda247.com/school/cuet-biology-mock-test-2025/" target="_blank">Adda247 Free Biology Mock Tests</a> — chapter-wise MCQs + full mocks. do at least 2 full ones before June 6th.</li>
+        <li>🌸 <a href="https://www.adda247.com/school/cuet-biology-question-paper/" target="_blank">Adda247 CUET Biology PYQ Papers</a> — 2024 & 2025 memory-based papers with solutions. actual exam questions.</li>
+        <li>🌸 NCERT Class 12 Bio is your bible — every in-text box, every exercise Q, every diagram you can draw from memory = guaranteed marks.</li>
+        <li>🌸 Draw these 5 diagrams from memory once a day: lac operon, DNA double helix, human male repro system, spermatogenesis flow, antibody Y-structure. it takes 10 minutes and sticks for life. 🪄</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ══════ CHEMISTRY ══════ -->
+  <div class="pane" id="pane-chem">
+    <div class="ph">
+      <div class="ph-icon">🫧</div>
+      <div class="ph-text">
+        <h2>Chemistry</h2>
+        <span class="sub">50 questions · 60 minutes · all compulsory · +5 correct / –1 wrong</span>
+      </div>
+    </div>
+    <div class="soft-note chem-n">
+      chemistry might feel big, but here's the secret: <strong>organic chemistry is literally half the paper</strong> — and it's just patterns. once you see the named reactions as little stories, it clicks. and i've put a full reactions table below so you never blank in the exam. you're more ready than you think. 🧪
+    </div>
+
+    <div class="tier-label t1">🌸 tier 1 — organic is your best friend (~50% of paper)</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🍋 Aldehydes, Ketones & Carboxylic Acids</span>
+        <span class="q-tag q-chem">~5–6 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Named reactions: Aldol condensation, Cannizzaro, Fehling's, Tollen's, Clemmensen, Wolff-Kishner</li>
+        <li>Nucleophilic addition mechanism to carbonyl group</li>
+        <li>Acidity of carboxylic acids vs phenols vs alcohols</li>
+        <li>Distinction tests between aldehyde & ketone</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=wEI8mOhsYjI" target="_blank">▶ Complete Chemistry One Shot — Nichod (Adda247)</a>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=15vjYaQmt70" target="_blank">▶ Chemistry All Important Qs One Shot (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🧲 Haloalkanes & Haloarenes</span>
+        <span class="q-tag q-chem">~4–5 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>SN1 vs SN2 — mechanism, conditions, racemisation vs inversion</li>
+        <li>Optical activity, R/S configuration basics</li>
+        <li>Grignard reagent formation and reactions</li>
+        <li>Environmental effects: DDT, freons, iodoform test (detects CH₃CO– group)</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=5sxlGmHXvGE" target="_blank">▶ CUET Chemistry — 75+ Qs in One Video (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌼 Alcohols, Phenols & Ethers</span>
+        <span class="q-tag q-chem">~4–5 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Lucas test — 3° reacts instantly, 1° doesn't react with ZnCl₂/HCl</li>
+        <li>Acidic strength: phenol > water > alcohol</li>
+        <li>Dehydration mechanism of alcohols (E1 vs E2)</li>
+        <li>Electrophilic substitution reactions in phenols</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=29S65eX2rKs" target="_blank">▶ Chemistry Paper Predictor Top 100 (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">💜 Amines</span>
+        <span class="q-tag q-chem">~3–4 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Basicity order — aliphatic > aromatic amines (lone pair availability)</li>
+        <li>Diazonium salt reactions: Sandmeyer (Cu salt), Gattermann (Cu powder)</li>
+        <li>Carbylamine test — detects 1° amines only (foul smell isocyanide)</li>
+        <li>Acylation, difference between 1°/2°/3° amines</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=15vjYaQmt70" target="_blank">▶ Chemistry Important Qs — Nichod (Adda247)</a>
+    </div>
+
+    <div class="tier-label t2">🍃 tier 2 — inorganic: memorise & score</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🔵 p-Block Elements (Groups 15–18)</span>
+        <span class="q-tag q-chem">~5–6 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Group 15: N₂ fixation, oxoacids of P & N, allotropes of phosphorus</li>
+        <li>Group 16: allotropes of sulfur, oxoacids of S, anomalous behaviour of O</li>
+        <li>Group 17: interhalogen compounds, bleaching powder, HF hydrogen bonding anomaly</li>
+        <li>Group 18: noble gas compounds (XeF₂, XeF₄), uses of He/Ne/Ar/Xe</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=29S65eX2rKs" target="_blank">▶ Chemistry Paper Predictor — Top 100 (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🟡 d & f Block + Coordination Compounds</span>
+        <span class="q-tag q-chem">~4–5 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Transition metals: colour (d-d transitions), magnetic properties, variable oxidation states</li>
+        <li>Lanthanoid contraction — causes, consequences</li>
+        <li>IUPAC naming of coordination compounds — rules + examples</li>
+        <li>Isomerism: geometrical (cis-trans in square planar & octahedral), optical</li>
+        <li>VBT (inner/outer orbital), Crystal Field Theory — high/low spin</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=0Bb33vFVe6A" target="_blank">▶ Coordination Compounds One Shot — MANZIL (Adda247)</a>
+    </div>
+
+    <div class="tier-label t2">🫧 tier 2 — physical chemistry: numbers = marks</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">⚡ Electrochemistry</span>
+        <span class="q-tag q-chem">~4–5 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Nernst equation — numerical application, effect of concentration on EMF</li>
+        <li>Standard electrode potentials, galvanic vs electrolytic cells</li>
+        <li>Molar conductivity, Kohlrausch's law, conductance</li>
+        <li>Faraday's laws of electrolysis — mass deposited numericals</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=kfAxk9rI8Ic" target="_blank">▶ Electrochemistry Revision Class (Adda247)</a>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=OBXID0HAxFo" target="_blank">▶ Electrochemistry Mahakumbh CUET (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">⏱️ Chemical Kinetics</span>
+        <span class="q-tag q-chem">~3–4 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Rate law, rate constant, order of reaction (from experiment, not stoichiometry!)</li>
+        <li>Half-life of first-order reactions = 0.693/k (constant regardless of conc.)</li>
+        <li>Arrhenius equation — activation energy, temperature dependence</li>
+        <li>Collision theory basics, molecularity vs order</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=5sxlGmHXvGE" target="_blank">▶ Complete Chemistry 75+ Qs (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🌊 Solutions</span>
+        <span class="q-tag q-chem">~3–4 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Raoult's law — vapour pressure lowering, ideal vs non-ideal solutions</li>
+        <li>Colligative properties — osmotic pressure (π = iCRT), ΔTb, ΔTf</li>
+        <li>Van't Hoff factor i — for electrolytes i &gt; 1 (NaCl: i = 2)</li>
+        <li>Molality not molarity for colligative properties (use mass of solvent in kg)</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=wEI8mOhsYjI" target="_blank">▶ Chemistry Nichod Full One Shot (Adda247)</a>
+    </div>
+
+    <div class="tier-label t3">🌙 tier 3 — quick wins, don't over-invest</div>
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🧴 Surface Chemistry · Biomolecules · Polymers · Everyday Life</span>
+        <span class="q-tag q-chem">~4–5 total</span>
+      </div>
+      <ul class="topic-points">
+        <li>Surface chemistry: adsorption types (physisorption vs chemisorption), Tyndall effect, colloids</li>
+        <li>Biomolecules: glucose anomers (α/β), protein levels (1°–4°), DNA vs RNA</li>
+        <li>Polymers: addition vs condensation, Nylon 6,6 and Bakelite structures</li>
+        <li>Everyday life: drug types (analgesic, antiseptic, antibiotic), soap micelle action</li>
+      </ul>
+      <a class="vlink chem-v" href="https://www.youtube.com/watch?v=JI2bBz5c838" target="_blank">▶ Chemistry EBP Set 02 with Solutions (Adda247)</a>
+    </div>
+
+    <div class="prac-box">
+      <h3>🫧 how to practise chemistry</h3>
+      <ul class="prac-list">
+        <li>🌸 <a href="https://www.adda247.com/school/cuet-chemistry-chapter-wise-weightage/" target="_blank">Adda247 Chemistry Chapter-wise MCQs</a> — free, topic by topic. start with organic every time.</li>
+        <li>🌸 <a href="https://www.adda247.com/school/cuet-chemistry-syllabus/" target="_blank">Adda247 CUET Chemistry Syllabus Page</a> — topic videos + study material all in one place.</li>
+        <li>🌸 NCERT Class 12 Chem Part 1 & 2 — every in-chapter example solved = most CUET Qs are modified NCERT examples.</li>
+        <li>🌸 d-block colour chart: Fe²⁺ = pale green · Cu²⁺ = blue · Cr³⁺ = violet · MnO₄⁻ = purple · CrO₄²⁻ = yellow. glance once a day.</li>
+      </ul>
+    </div>
+
+    <!-- HURDLE PATCH 1: NAMED REACTIONS TABLE -->
+    <div class="hurdle-box">
+      <div class="hurdle-hd">🛡️ hurdle patch — organic named reactions: your memory table</div>
+      <p class="hurdle-intro">this is what trips people up in the exam — they "know" the reactions but blank under pressure. read this table once a day for 5 days and it becomes automatic. the memory hooks in the last column are the ones that stick. 🌸</p>
+      <div class="drill-wrap">
+        <table class="drill-table">
+          <thead>
+            <tr><th>reaction</th><th>what it does</th><th>reagent / condition</th><th>memory hook</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Aldol Condensation</td><td>Two aldehydes/ketones join → β-hydroxy carbonyl compound</td><td>dil. NaOH, warm</td><td><em>"Aldol adds itself"</em></td></tr>
+            <tr><td>Cannizzaro Reaction</td><td>Aldehyde with NO α-H → one oxidises, one reduces (disproportionation)</td><td>conc. NaOH; no α-H</td><td><em>"Cannizzaro can't do Aldol — no α-H"</em></td></tr>
+            <tr><td>Fehling's Test</td><td>Detects aliphatic aldehydes → brick-red ppt</td><td>Fehling's soln A + B, heat</td><td><em>"Fehling Finds aliphatic"</em></td></tr>
+            <tr><td>Tollen's Test</td><td>Detects ALL aldehydes → silver mirror on glass</td><td>ammoniacal AgNO₃, warm</td><td><em>"Tollen's = silver Throne"</em></td></tr>
+            <tr><td>Clemmensen Reduction</td><td>C=O → CH₂ (acidic medium)</td><td>Zn-Hg + conc. HCl</td><td><em>"Clemmensen = acidic reducer"</em></td></tr>
+            <tr><td>Wolff-Kishner</td><td>C=O → CH₂ (basic medium)</td><td>NH₂NH₂ + KOH, heat</td><td><em>"Wolff = basic, opposite of Clemmensen"</em></td></tr>
+            <tr><td>Sandmeyer Reaction</td><td>Diazonium salt → aryl halide</td><td>CuCl or CuBr + HCl / HBr</td><td><em>"Sand + copper salt = swap"</em></td></tr>
+            <tr><td>Gattermann Reaction</td><td>Like Sandmeyer but uses Cu powder</td><td>Cu powder + HX</td><td><em>"Gattermann = Sandmeyer's cheaper cousin"</em></td></tr>
+            <tr><td>Carbylamine Test</td><td>1° amines only → foul-smelling isocyanide</td><td>CHCl₃ + alc. KOH, heat</td><td><em>"Carbyl cries (smells) = PRIMARY only"</em></td></tr>
+            <tr><td>Lucas Test</td><td>Distinguishes 1°/2°/3° alcohols by turbidity speed</td><td>anhydrous ZnCl₂ + conc. HCl</td><td><em>"3° = instant cloud; 1° = no reaction at RT"</em></td></tr>
+            <tr><td>Iodoform Test</td><td>Detects CH₃CO– group (methyl ketones) or ethanol</td><td>I₂ + NaOH, warm</td><td><em>"Iodoform = Identifies methyl ketones"</em></td></tr>
+            <tr><td>SN1 vs SN2</td><td>SN1 = 2-step, carbocation, racemisation; SN2 = 1-step, backside attack, inversion</td><td>SN1: polar protic; SN2: polar aprotic</td><td><em>"SN1 = Slow first step; SN2 = backStab"</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- HURDLE PATCH 2: PHYSICAL CHEM FORMULA CHEATSHEET -->
+    <div class="hurdle-box">
+      <div class="hurdle-hd">🛡️ hurdle patch — physical chemistry formula cheatsheet</div>
+      <p class="hurdle-intro">numericals only feel scary until you've practised the formula 3 times. here are every equation CUET tests, with plain-english symbol explanations and the specific trap to watch out for. 🌿</p>
+      <div class="drill-wrap">
+        <table class="drill-table">
+          <thead>
+            <tr><th>topic</th><th>formula</th><th>symbols in plain words</th><th>exam trap</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Nernst Equation</td><td>E = E° – (0.0591/n) log Q</td><td>E° = standard potential; n = electrons; Q = reaction quotient</td><td><em>always log Q not ln Q in this form</em></td></tr>
+            <tr><td>Molar Conductivity</td><td>Λm = (κ × 1000) / M</td><td>κ = conductivity (S/cm); M = molarity (mol/L)</td><td><em>κ must be in S/cm, not S/m</em></td></tr>
+            <tr><td>Faraday's Law</td><td>m = (M × I × t) / (n × F)</td><td>M = molar mass; I = current (A); t = time (s); F = 96500 C</td><td><em>always convert time to seconds first</em></td></tr>
+            <tr><td>Rate Law</td><td>r = k [A]ˣ [B]ʸ</td><td>x, y = experimentally found orders (NOT stoichiometric coefficients!)</td><td><em>order ≠ stoichiometry unless told so</em></td></tr>
+            <tr><td>Half-Life 1st Order</td><td>t½ = 0.693 / k</td><td>k = rate constant; t½ is constant regardless of concentration</td><td><em>constant t½ = first order reaction</em></td></tr>
+            <tr><td>Arrhenius Equation</td><td>k = A · e^(–Ea/RT)</td><td>Ea = activation energy (J/mol); R = 8.314; T = Kelvin</td><td><em>higher Ea → slower reaction → more sensitive to temp</em></td></tr>
+            <tr><td>Raoult's Law</td><td>p = x₁ · p°₁</td><td>x₁ = mole fraction of SOLVENT; p°₁ = pure solvent VP</td><td><em>relative lowering of VP = x₂ (mole fraction of solute)</em></td></tr>
+            <tr><td>Osmotic Pressure</td><td>π = iCRT</td><td>i = van't Hoff factor; C = molarity; R = 0.0821 L·atm/mol·K; T = K</td><td><em>NaCl: i = 2; CaCl₂: i = 3</em></td></tr>
+            <tr><td>ΔTb (boiling pt rise)</td><td>ΔTb = i · Kb · m</td><td>Kb = ebullioscopic constant; m = MOLALITY (mol/kg)</td><td><em>molality not molarity — use kg of solvent</em></td></tr>
+            <tr><td>ΔTf (freezing pt drop)</td><td>ΔTf = i · Kf · m</td><td>same as above but for freezing point</td><td><em>Tf(solution) = Tf(solvent) – ΔTf (it DROPS)</em></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hurdle-intro" style="margin-top:12px; margin-bottom:0;">🌸 <strong style="font-style:normal; color:var(--rose)">daily drill:</strong> each morning, pick one row, write the formula from memory, then solve one NCERT numerical using it. 10 minutes. unshakeable by exam day.</p>
+    </div>
+  </div>
+
+  <!-- ══════ GAT ══════ -->
+  <div class="pane" id="pane-gat">
+    <div class="ph">
+      <div class="ph-icon">🧠</div>
+      <div class="ph-text">
+        <h2>General Aptitude Test</h2>
+        <span class="sub">50 questions · 60 minutes · all compulsory · +5 correct / –1 wrong</span>
+      </div>
+    </div>
+    <div class="soft-note gat-n">
+      gat is your <strong>secret power move</strong>. unlike bio and chem, there's no deep syllabus to memorise — it rewards sharp thinking and pattern recognition. a pisces reads rooms and sees connections naturally. that's exactly what gat asks for. i've also put a full current affairs grid below so GK stops being a lottery. 🌊
+    </div>
+
+    <div class="tier-label t1">🌸 tier 1 — fastest marks, attempt these first in exam</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🧩 Logical & Analytical Reasoning</span>
+        <span class="q-tag q-gat">~10–12 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Analogies, odd one out, series completion (number & letter)</li>
+        <li>Syllogisms, statement-conclusion, logical deductions</li>
+        <li>Blood relations, direction sense, seating arrangements</li>
+        <li>Coding-decoding, Venn diagrams, inequalities</li>
+      </ul>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=87tTIHWOLVE" target="_blank">▶ Complete GAT One Shot Marathon (Adda247)</a>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=Rbh6ZfmhRGs" target="_blank">▶ GAT Top 50 Most Important Qs (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🔢 Quantitative Aptitude</span>
+        <span class="q-tag q-gat">~10–12 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Percentages, profit & loss, simple & compound interest</li>
+        <li>Ratio & proportion, averages, mixture & alligation</li>
+        <li>Time-work, time-speed-distance (speed ratio → inverse time ratio)</li>
+        <li>Basic algebra, mensuration (areas & volumes)</li>
+        <li>Data interpretation — bar graphs, pie charts, tables</li>
+      </ul>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=ASXThHpcavw" target="_blank">▶ Complete Quant One Shot — Shobhit Sir (Adda247)</a>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=xd3aVetZgvs" target="_blank">▶ Advance Maths All Chapters — Amit Sir (Adda247)</a>
+    </div>
+
+    <div class="tier-label t2">🍃 tier 2 — gk & science: structured prep, big reward</div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">📰 General Knowledge & Current Affairs</span>
+        <span class="q-tag q-gat">~10–12 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Current affairs — last 6 months: summits, govt schemes, sports, awards, UN reports</li>
+        <li>History — modern India milestones, independence movement key events</li>
+        <li>Geography — capitals, national parks, rivers, passes, biosphere reserves</li>
+        <li>Polity — key constitutional articles, important offices & appointments</li>
+        <li>Economy — RBI, GDP basics, PM flagship schemes</li>
+      </ul>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=UQUFbxJqlUk" target="_blank">▶ GK One Shot — Full Syllabus in 1 Video (Adda247)</a>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=gnlc64_FrnQ" target="_blank">▶ GAT Top 100 Expected Qs One Shot (Adda247)</a>
+    </div>
+
+    <div class="topic-row">
+      <div class="topic-top">
+        <span class="topic-name">🔬 General Science & Environment</span>
+        <span class="q-tag q-gat">~8–10 questions</span>
+      </div>
+      <ul class="topic-points">
+        <li>Basic Physics — Newton's laws, optics, electricity, waves</li>
+        <li>Basic Chemistry — periodic trends, pH scale, common reactions</li>
+        <li>Basic Biology — cell types, human organ systems, vitamins & deficiency diseases</li>
+        <li>Environment — greenhouse gases, ozone layer, COP summits, Red Data Book (IUCN)</li>
+        <li>Computer basics — hardware, software, internet, binary basics</li>
+      </ul>
+      <a class="vlink gat-v" href="https://www.youtube.com/watch?v=87tTIHWOLVE" target="_blank">▶ Complete GAT Marathon — all sections (Adda247)</a>
+    </div>
+
+    <div class="prac-box">
+      <h3>🧠 how to practise GAT</h3>
+      <ul class="prac-list">
+        <li>🌸 <a href="https://www.adda247.com/school/cuet-general-test-question-paper/" target="_blank">Adda247 GAT Previous Year Papers</a> — 2022, 2023, 2024. do them timed (60 min strict). this alone is the best prep there is.</li>
+        <li>🌸 <a href="https://www.adda247.com/school/cuet-general-knowledge-important-topics/" target="_blank">Adda247 CUET GAT Important GK Topics</a> — focused list, no overwhelm.</li>
+        <li>🌸 Join <a href="https://t.me/cuetAdda247" target="_blank">CUETAdda247 on Telegram</a> — they post daily GK MCQs + current affairs PDFs. 10 mins a day = real gains. 🌿</li>
+        <li>🌸 For quant: memorise squares 1–25, cubes 1–15, fractions as % (1/8=12.5%, 1/6=16.67%, 1/9=11.1%). once you have these, calculations feel effortless.</li>
+        <li>🌸 Attempt GAT in this order: Reasoning → Quant → General Science → GK. fast confident sections first = snowball effect. 🌊</li>
+      </ul>
+    </div>
+
+    <!-- HURDLE PATCH 3: CURRENT AFFAIRS GK GRID -->
+    <div class="hurdle-box">
+      <div class="hurdle-hd">🛡️ hurdle patch — current affairs & static GK: the exact things CUET keeps asking</div>
+      <p class="hurdle-intro">GK feels like a lottery, but it really isn't — CUET repeats the same <em>categories</em> every year. here's what to spend your time on. read one card a day, cycle through by June 5th — that's not studying, it's just <em>noticing</em>. you can do that. 🌸</p>
+      <div class="gk-grid">
+
+        <div class="gk-card">
+          <div class="gk-card-title">🏆 Awards & Honours</div>
+          <ul class="gk-list">
+            <li>Bharat Ratna 2024: Karpoori Thakur, LK Advani, PV Narasimha Rao, Chaudhary Charan Singh, MS Swaminathan</li>
+            <li>Nobel Peace 2024: Nihon Hidankyo (Japanese atomic bomb survivors)</li>
+            <li>Nobel Literature 2024: Han Kang (South Korea)</li>
+            <li>Nobel Physics 2024: Geoffrey Hinton & John Hopfield (AI/neural networks)</li>
+            <li>Nobel Chemistry 2024: AlphaFold / protein structure (Demis Hassabis, John Jumper, David Baker)</li>
+            <li>Dada Saheb Phalke 2023: Mithun Chakraborty</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">🌍 Summits & International Events</div>
+          <ul class="gk-list">
+            <li>G20 Summit 2023 — New Delhi, India hosted (theme: Vasudhaiva Kutumbakam)</li>
+            <li>COP29 2024 — Baku, Azerbaijan</li>
+            <li>SCO Summit 2024 — Astana, Kazakhstan</li>
+            <li>BRICS Summit 2024 — Kazan, Russia</li>
+            <li>ASEAN Summit 2024 — Vientiane, Laos</li>
+            <li>IMF & World Bank HQ — Washington D.C., USA</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">🏛️ Govt Schemes (year + purpose)</div>
+          <ul class="gk-list">
+            <li>PM Awas Yojana — affordable housing for all</li>
+            <li>Jal Jeevan Mission — tap water to every rural household by 2024</li>
+            <li>PM Vishwakarma Yojana (2023) — support for traditional artisans</li>
+            <li>Ayushman Bharat — ₹5 lakh health insurance per family per year</li>
+            <li>PM Kisan Samman Nidhi — ₹6000/year direct to farmers</li>
+            <li>One Nation One Ration Card — portable ration across states</li>
+            <li>PM Jan Dhan Yojana — financial inclusion, zero-balance bank accounts</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">🏏 Sports 2024</div>
+          <ul class="gk-list">
+            <li>ICC T20 World Cup 2024 — India won 🇮🇳 (final vs South Africa, Barbados)</li>
+            <li>Paris Olympics 2024 — India: 6 medals total (1 silver Neeraj Chopra, 5 bronze)</li>
+            <li>Chess World Championship 2024 — D. Gukesh (India) youngest ever champion, beat Ding Liren</li>
+            <li>WTA Finals 2024 — Aryna Sabalenka</li>
+            <li>FIFA World Cup 2022 — Argentina won (Lionel Messi)</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">🇮🇳 India Firsts & Records</div>
+          <ul class="gk-list">
+            <li>Chandrayaan-3 (Aug 23, 2023) — India first nation to land near lunar south pole 🌙</li>
+            <li>Aditya-L1 — India's first solar mission, launched Sep 2023</li>
+            <li>India becomes most populous country (2023, surpassing China per UN)</li>
+            <li>India's G20 Presidency 2022–23</li>
+            <li>INS Vikrant — India's first indigenous aircraft carrier (commissioned Sep 2022)</li>
+            <li>India's UPI — largest real-time payment system in the world</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">📜 Polity Quick Recall</div>
+          <ul class="gk-list">
+            <li>Article 32 — Right to Constitutional Remedies ("heart of Constitution" — Ambedkar)</li>
+            <li>Article 370 — special status J&K; abrogated August 5, 2019</li>
+            <li>Article 356 — President's Rule in states</li>
+            <li>Article 21A — Right to Education (added by 86th Amendment)</li>
+            <li>Lok Sabha max 552; Rajya Sabha max 250 seats</li>
+            <li>CAG appointed by President; reports to Parliament</li>
+            <li>DPSP — Part IV (not justiciable); Fundamental Rights — Part III (justiciable)</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">🌿 Environment (GAT loves this)</div>
+          <ul class="gk-list">
+            <li>Paris Agreement 2015 — limit warming to 1.5°C above pre-industrial levels</li>
+            <li>Montreal Protocol — phaseout of CFCs causing ozone depletion</li>
+            <li>Ramsar Sites — wetlands of intl importance; India has 75+ Ramsar sites</li>
+            <li>Project Tiger (1973) — 53 tiger reserves currently in India</li>
+            <li>Project Elephant (1992) — for Asian elephant conservation</li>
+            <li>Red Data Book — maintained by IUCN (International Union for Conservation of Nature)</li>
+            <li>Biosphere Reserves in India — 18 total, 12 UNESCO-recognised</li>
+          </ul>
+        </div>
+
+        <div class="gk-card">
+          <div class="gk-card-title">🔢 Quant Speed Shortcuts</div>
+          <ul class="gk-list">
+            <li>x% of y = y% of x — swap if one is easier to calculate</li>
+            <li>Successive % change: (a + b + ab/100)% — never just add</li>
+            <li>SI = PRT/100 · CI = P(1 + R/100)ⁿ – P</li>
+            <li>Speed ratio a:b → time ratio b:a (inverse!)</li>
+            <li>A & B work: together = xy/(x+y) days</li>
+            <li>Avg of n consecutive integers = middle number</li>
+            <li>Fractions: 1/3=33.3% · 1/4=25% · 1/6=16.67% · 1/8=12.5% · 1/9=11.1%</li>
+          </ul>
+        </div>
+
+      </div><!-- /gk-grid -->
+    </div>
+  </div>
+
+  <!-- ══════ TIMETABLE ══════ -->
+  <div class="pane" id="pane-time">
+    <div class="ph">
+      <div class="ph-icon">🗓️</div>
+      <div class="ph-text">
+        <h2>Your Gentle Plan</h2>
+        <span class="sub">june 1 → june 6 · one thing at a time · you don't have to rush</span>
+      </div>
+    </div>
+    <div class="soft-note" style="border-color: var(--time); background: rgba(201,139,139,0.07);">
+      this isn't a punishing schedule. it's just a gentle path. each day has one focus per subject — nothing wild, nothing impossible. <strong>you just need to show up, and it adds up.</strong> i promise. 🌸
+    </div>
+
+    <div class="countdown">
+      <h3>🌙 until june 6th</h3>
+      <div class="cd-num" id="cdnum">—</div>
+      <div class="cd-label">days left</div>
+      <div class="cd-note">every single one matters, and every single one is enough 🌿</div>
+    </div>
+
+    <div class="week">
+      <div class="week-hd">🌸 june 1 · sunday — settle in, orient yourself</div>
+      <div class="day"><div class="dl">morning<br>8–11</div><div class="dt"><span class="tt t-bio">bio</span> Watch Complete Biology One Shot — Nichod Series (Adda247). take soft notes, circle anything shaky. also review the reactions drill table in chem tab.</div></div>
+      <div class="day"><div class="dl">afternoon<br>12–3</div><div class="dt"><span class="tt t-chem">chem</span> Organic: Aldehydes / Ketones / Amines. Watch Nichod Chemistry One Shot. write your named reactions table from the hurdle patch — copy it once by hand.</div></div>
+      <div class="day"><div class="dl">evening<br>4–6</div><div class="dt"><span class="tt t-gat">gat</span> Watch Complete GAT Marathon (Adda247). do 15 reasoning Qs from PYQ paper — just to warm up, no pressure.</div></div>
+      <div class="day"><div class="dl">night<br>7–9</div><div class="dt"><span class="tt t-rev">revision</span> Flip NCERT Bio Ch 1–4. Redraw one diagram from memory. Read GK cards 1 & 2 from the GAT hurdle grid. then rest. 🌙</div></div>
+    </div>
+
+    <div class="week">
+      <div class="week-hd">💜 june 2 · monday — genetics + p-block + gk cards</div>
+      <div class="day"><div class="dl">morning<br>8–11</div><div class="dt"><span class="tt t-bio">bio</span> Molecular Basis of Inheritance — NCERT Ch 6 fully. Draw lac operon from memory. Write 5 DNA structure facts.</div></div>
+      <div class="day"><div class="dl">afternoon<br>12–3</div><div class="dt"><span class="tt t-chem">chem</span> Inorganic: p-Block (15–18) → d&f Block → Coordination Compounds. make your transition metal colour chart from the tier 2 notes. 🎨</div></div>
+      <div class="day"><div class="dl">evening<br>4–6</div><div class="dt"><span class="tt t-gat">gat</span> GK One Shot video (Adda247). then read GK cards 3 & 4 (Govt Schemes + Sports) from the GAT hurdle grid. write anything you didn't know.</div></div>
+      <div class="day"><div class="dl">night<br>7–9</div><div class="dt"><span class="tt t-mock">mock</span> One chapter-wise Biology quiz on Adda247 (Genetics). Check answers. Note the 1–2 topics to glance at tomorrow — just a note, not a spiral. 🌸</div></div>
+    </div>
+
+    <div class="week">
+      <div class="week-hd">🌿 june 3 · tuesday — health + electrochemistry + quant</div>
+      <div class="day"><div class="dl">morning<br>8–11</div><div class="dt"><span class="tt t-bio">bio</span> Human Health & Disease (NCERT Ch 8 fully) + Microbes in Human Welfare. write AIDS stages + STP steps from memory.</div></div>
+      <div class="day"><div class="dl">afternoon<br>12–3</div><div class="dt"><span class="tt t-chem">chem</span> Electrochemistry + Chemical Kinetics — solve every NCERT example numerical. Use the physical chem formula cheatsheet in chem tab while you work.</div></div>
+      <div class="day"><div class="dl">evening<br>4–6</div><div class="dt"><span class="tt t-gat">gat</span> Quant One Shot — Shobhit Sir or Amit Sir (Adda247). Do 20 timed Quant Qs — 1 min per Q max. Use the shortcut list from the GK grid.</div></div>
+      <div class="day"><div class="dl">night<br>7–9</div><div class="dt"><span class="tt t-mock">mock</span> Organic chapter mock on Adda247. Note wrong answers. Is it named reactions? mechanisms? that tells you which row of the hurdle table to re-read tomorrow. 🌙</div></div>
+    </div>
+
+    <div class="week">
+      <div class="week-hd">🪷 june 4 · wednesday — biotechnology + solutions + full GAT mock</div>
+      <div class="day"><div class="dl">morning<br>8–11</div><div class="dt"><span class="tt t-bio">bio</span> Biotechnology full chapter — rDNA tools, PCR, insulin production, Bt toxin, gene therapy. Watch Adda247 Biotech one shot.</div></div>
+      <div class="day"><div class="dl">afternoon<br>12–2</div><div class="dt"><span class="tt t-chem">chem</span> Solutions + Surface Chemistry. Do all NCERT colligative properties numericals — use the formula cheatsheet rows for osmotic pressure and ΔTb, ΔTf.</div></div>
+      <div class="day"><div class="dl">afternoon<br>2:30–3:30</div><div class="dt"><span class="tt t-mock">mock</span> ⏱️ Full timed GAT mock — 50 Qs in 60 minutes. strict. no peeking. review every wrong answer after. Read GK cards 5–8 tonight.</div></div>
+      <div class="day"><div class="dl">evening<br>5–7</div><div class="dt"><span class="tt t-bio">bio</span> Ecology & Biodiversity — quick read only. energy pyramids, in-situ / ex-situ, greenhouse effect. free marks. 🌍</div></div>
+    </div>
+
+    <div class="week">
+      <div class="week-hd">✨ june 5 · thursday — full mock day + gentle evening</div>
+      <div class="day"><div class="dl">9–10 AM</div><div class="dt"><span class="tt t-mock">mock</span> ⏱️ Full Biology Mock — 50 Qs, 60 min, exam conditions. you're going to do better than you expect.</div></div>
+      <div class="day"><div class="dl">10:30–11:30</div><div class="dt"><span class="tt t-mock">mock</span> ⏱️ Full Chemistry Mock — 50 Qs, 60 min. same rules.</div></div>
+      <div class="day"><div class="dl">1–3 PM</div><div class="dt"><span class="tt t-rev">revision</span> Review today's wrong answers only — find those NCERT pages. no new topics. reinforcing, not cramming.</div></div>
+      <div class="day"><div class="dl">4–6 PM</div><div class="dt"><span class="tt t-rev">revision</span> Flip through your notes — diagrams, named reactions table, formula cheatsheet, key bio facts. calm review, not panic reading. 🌸</div></div>
+      <div class="day"><div class="dl">7–8 PM</div><div class="dt"><span class="tt t-gat">gat</span> Final current affairs recap — cycle through all 8 GK cards once quickly. then close everything. you're done. 🌙</div></div>
+      <div class="day"><div class="dl">8 PM +</div><div class="dt"><span class="tt t-rest">rest 🌸</span> Warm drink, comfort playlist, journal if you want. sleep by 10 PM. your brain consolidates everything while you dream. trust that. 💜</div></div>
+    </div>
+
+    <div class="week exam-day">
+      <div class="week-hd" style="color: var(--rose);">🌟 june 6 · exam day · the day that was always yours</div>
+      <div class="day"><div class="dl">morning</div><div class="dt">light breakfast, no new studying. glance at your one-page notes — not to learn, just to feel familiar. you already know this.</div></div>
+      <div class="day"><div class="dl">at the exam</div><div class="dt">read all 50 Qs first. mark easy/medium/hard. attempt easy first, come back. no blank answers — make an educated guess (–1 is recoverable across 50 Qs). use every single minute.</div></div>
+      <div class="day"><div class="dl">mindset 🌊</div><div class="dt">you feel deeply, you care deeply — that emotional intelligence is actually a superpower in an MCQ exam. your gut instinct on the first read? trust it. you've prepared. now go show them what you know. 💜</div></div>
+    </div>
+
+    <div class="final">
+      <div class="q">"she studied quietly,<br>and the ocean inside her<br>became the answer."</div>
+      <p>i made this because i believe in you. bio, chemistry, gat — three subjects made for someone who pays attention to the world the way you do. you're not behind. you're exactly where you need to be, with exactly enough time. just follow this, one gentle day at a time. 🌸</p>
+      <small>📌 all videos: youtube.com/@cuetadda247 · daily gk: t.me/cuetAdda247 · free mocks: adda247.com</small>
+    </div>
+  </div>
+
+</div><!-- /wrap -->
+
+<script>
+document.querySelectorAll('.tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const t = btn.dataset.t;
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('on'));
+    document.querySelectorAll('.pane').forEach(p => p.classList.remove('on'));
+    btn.classList.add('on');
+    document.getElementById('pane-' + t).classList.add('on');
+  });
+});
+(function() {
+  const exam = new Date('2025-06-06T00:00:00');
+  const now  = new Date();
+  const diff = Math.ceil((exam - now) / 864e5);
+  const el   = document.getElementById('cdnum');
+  if (!el) return;
+  if (diff > 0) el.textContent = diff;
+  else if (diff === 0) el.textContent = '🌸';
+  else el.textContent = '✨';
+})();
+</script>
+</body>
+</html>
